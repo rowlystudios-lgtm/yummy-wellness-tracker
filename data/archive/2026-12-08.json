@@ -1,0 +1,34 @@
+{
+  "published": "2026-12-08T00:21:28.031802+00:00",
+  "next_refresh": "2026-12-09T11:00:00+00:00",
+  "week_headline": "Black Friday supplement deals flood social feeds as shoppers question whether their monthly buys are actually worth the hype",
+  "stats": {
+    "misleading_pct": "20%",
+    "true_pct": "80%",
+    "total_scored": 1
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "claim": "The supplements I buy every month are all reduced in the Black Friday sales",
+      "source": "News",
+      "platform": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/supplements-buy-every-month-reduced-145217000.html",
+      "hours_ago": 12,
+      "score": 62,
+      "score_label": "Nuanced",
+      "score_type": "mixed",
+      "claim_tag": "Partially true",
+      "verdict": "Yes, Black Friday genuinely does bring real discounts on supplements \u2014 that part is true and nothing to overthink. The nudge worth catching is that a good deal on a supplement you didn't need before the sale is still a supplement you don't need. Evidence for most everyday supplements is mixed at best for people already eating a reasonably varied diet, so a 40% discount on something unsupported is still money out the door.",
+      "verdict_highlight": "A discount doesn't create a health need",
+      "sources": [
+        "NIH Office of Dietary Supplements \u2014 Dietary Supplement Fact Sheets",
+        "JAMA 2022 \u2014 Multivitamins and health outcomes in well-nourished adults",
+        "Harvard T.H. Chan School of Public Health \u2014 The Nutrition Source: Vitamins and Minerals",
+        "EFSA \u2014 Dietary Reference Values and supplement safety reviews"
+      ],
+      "global_opinion": "In the US, the supplement industry is loosely regulated by the FDA under DSHEA, meaning products reach shelves without pre-market proof of efficacy, so Black Friday sales move enormous volume with little consumer pushback. The EU and UK take a stricter line \u2014 EFSA and the MHRA require substantiated health claims, so the range of products on sale tends to be narrower and more evidence-grounded. In Australia, the TGA sits somewhere in between, requiring listed products to meet safety standards but not always robust efficacy evidence, meaning savvy shoppers are advised to check the ARTG register before grabbing a deal.",
+      "brit_take": "Nothing says 'January health kick' quite like a cupboard full of November impulse buys. At least the vitamin D might actually earn its keep given the weather."
+    }
+  ]
+}
