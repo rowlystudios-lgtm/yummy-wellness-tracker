@@ -1,0 +1,34 @@
+{
+  "published": "2026-12-15T08:19:38.874750+00:00",
+  "next_refresh": "2026-12-16T11:00:00+00:00",
+  "week_headline": "Holiday eating guides flood health media as dietitians push balance over restriction heading into the festive season",
+  "stats": {
+    "misleading_pct": "10%",
+    "true_pct": "90%",
+    "total_scored": 1
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "claim": "Dietitian - approved healthy ways to celebrate holiday season",
+      "source": "News",
+      "platform": "wjcl.com",
+      "url": "https://www.wjcl.com/article/dietitian-holiday-wellness-tips/74702600",
+      "hours_ago": 12,
+      "score": 82,
+      "score_label": "Nuanced",
+      "score_type": "mixed",
+      "claim_tag": "Partially true",
+      "verdict": "Dietitian-approved holiday eating advice is generally grounded in solid nutritional science \u2014 think balance, mindful eating, and not skipping meals before a big feast. The guidance is real and helpful, but 'healthy ways to celebrate' can sometimes tip into diet culture territory, making people feel guilty about perfectly normal seasonal enjoyment. The best evidence supports flexibility and moderation rather than strict rules, and one indulgent meal genuinely does not derail long-term health.",
+      "verdict_highlight": "One festive meal won't derail your health",
+      "sources": [
+        "Harvard T.H. Chan School of Public Health - The Nutrition Source",
+        "British Dietetic Association (BDA)",
+        "Journal of Nutrition - mindful eating research",
+        "CDC - Healthy Eating for a Healthy Weight"
+      ],
+      "global_opinion": "In the US, holiday nutrition content often centres on calorie counting and 'damage control,' reflecting a diet-culture-heavy media environment. Scandinavian countries tend to frame festive eating around social connection and traditional foods without the same guilt framing. In Mediterranean cultures, holiday feasting is considered a natural and healthy part of community life, with no real cultural tension between celebration and good nutrition.",
+      "brit_take": "In Britain, the idea of a dietitian telling you how to enjoy Christmas is met with polite nodding and then immediately ignored in favour of a second mince pie \u2014 which, honestly, is probably fine."
+    }
+  ]
+}
