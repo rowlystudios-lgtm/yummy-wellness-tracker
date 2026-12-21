@@ -1,0 +1,35 @@
+{
+  "published": "2026-12-21T20:05:30.028203+00:00",
+  "next_refresh": "2026-12-22T11:00:00+00:00",
+  "week_headline": "Morning meal choices take centre stage as dietitians push back against ultra-processed breakfast staples and champion whole-food alternatives for heart health",
+  "stats": {
+    "misleading_pct": "15%",
+    "true_pct": "85%",
+    "total_scored": 1
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "claim": "Best breakfasts to lower blood pressure , according to dietitians \u2013 NBC 6 South Florida",
+      "source": "News",
+      "platform": "nbcmiami.com",
+      "url": "https://www.nbcmiami.com/news/health/best-breakfasts-lower-blood-pressure/3902775/",
+      "hours_ago": 12,
+      "score": 82,
+      "score_label": "Nuanced",
+      "score_type": "mixed",
+      "claim_tag": "Partially true",
+      "verdict": "There's solid science behind certain breakfast foods helping to manage blood pressure \u2014 oats, berries, low-fat dairy, bananas, and leafy greens all have genuine evidence linking them to modest blood pressure reductions, largely through fibre, potassium, and magnesium. That said, no single meal is a silver bullet; blood pressure is shaped by your whole diet, sleep, stress, exercise, and genetics over time. Dietitian-backed guidance here is broadly trustworthy, but headlines can overstate how quickly or dramatically breakfast swaps will move the needle.",
+      "verdict_highlight": "No single breakfast fixes blood pressure alone",
+      "sources": [
+        "DASH Diet \u2014 National Heart, Lung, and Blood Institute (NIH)",
+        "Harvard T.H. Chan School of Public Health \u2014 The Nutrition Source",
+        "BMJ 2021 \u2014 Dietary patterns and hypertension risk",
+        "Journal of Nutrition \u2014 Oats and cardiovascular health",
+        "NHS \u2014 Food and blood pressure guidance"
+      ],
+      "global_opinion": "In the US, the DASH diet framework heavily influences dietitian advice and is widely endorsed by the American Heart Association, making breakfast recommendations like this common in mainstream media. The UK's NHS similarly promotes potassium-rich and low-sodium foods but tends to emphasise overall dietary patterns rather than spotlighting individual meals. In Japan, a traditional breakfast of miso soup, fish, and rice reflects a naturally low-saturated-fat pattern associated with lower cardiovascular disease rates, though sodium in miso remains a point of debate among researchers.",
+      "brit_take": "Swapping a full English for porridge and berries is genuinely decent advice \u2014 just don't expect your GP to retire because of it."
+    }
+  ]
+}
