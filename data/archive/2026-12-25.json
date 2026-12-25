@@ -1,0 +1,35 @@
+{
+  "published": "2026-12-25T17:31:39.840662+00:00",
+  "next_refresh": "2026-12-26T11:00:00+00:00",
+  "week_headline": "Food safety fears dominate health headlines as contaminated irrigation water puts fresh produce under the microscope globally",
+  "stats": {
+    "misleading_pct": "15%",
+    "true_pct": "85%",
+    "total_scored": 1
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "claim": "When Healthy Food Becomes A Health Risk : The Hidden Dangers of Vegetables Grown and Washed With Contaminated Water \u2013 Ghanamma . com",
+      "source": "News",
+      "platform": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/25/when-healthy-food-becomes-a-health-risk-the-hidden-dangers-of-vegetables-grown-and-washed-with-contaminated-water-75/",
+      "hours_ago": 12,
+      "score": 82,
+      "score_label": "Nuanced",
+      "score_type": "mixed",
+      "claim_tag": "Partially true",
+      "verdict": "This one is largely real. Vegetables grown or washed with contaminated water \u2014 carrying pathogens like E. coli, Salmonella, or heavy metals \u2014 are a genuine and well-documented public health concern, particularly in low- and middle-income countries where wastewater irrigation is common. The WHO and CDC both flag this as a leading cause of foodborne illness worldwide. That said, the framing of 'hidden dangers' slightly overstates the mystery \u2014 this isn't news to food safety scientists, and proper washing, cooking, and regulated water sources significantly reduce the risk for most people.",
+      "verdict_highlight": "Contaminated irrigation water is a real, documented risk",
+      "sources": [
+        "WHO \u2013 Food Safety and Foodborne Illness Fact Sheet",
+        "CDC \u2013 Foodborne Illness and Germs",
+        "FAO/WHO \u2013 Safety of Fruits and Vegetables (Codex Alimentarius)",
+        "Lancet \u2013 Planetary Health: Wastewater use in agriculture",
+        "Journal of Food Protection \u2013 Pathogen survival on fresh produce"
+      ],
+      "global_opinion": "In Ghana and much of sub-Saharan Africa, wastewater irrigation is widely practised due to water scarcity, and local health authorities are actively working with the FAO to introduce safer farming guidelines. In Europe, the EU's strict Farm to Fork strategy and water quality regulations under Directive 2000/60/EC mean this risk is heavily controlled, though not eliminated. In the United States, the FDA's Food Safety Modernization Act specifically addresses agricultural water standards for fresh produce, making contamination events less common but still occasionally reported in leafy greens and sprouts.",
+      "brit_take": "Britain has had its own romaine lettuce scares, so we're not exactly above all this \u2014 though our habit of boiling vegetables into submission does quietly solve a few food safety problems nobody talks about."
+    }
+  ]
+}
